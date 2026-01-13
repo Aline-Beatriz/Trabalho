@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de cadastro</title>
+    <link rel="stylesheet" href="listacad.css">
+</head>
+<body>
+<div id="fPessoas">
+    <h1>Lista de Cadastros</h1>
+    <p  class="subtitulo">Associação Comunitária Itaqui Bacanga</p>
+    <input type="text" placeholder="Buscar..." id="input-busca">
+
+    <button  onclick="window.location.href='../cadastro/cadastro.html'" class="btn-cadastrar">Cadastrar</button>
+        <table id="tb-associados">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Tipo</th>
+                    <th>Status</th>
+                    <th>Situação</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="lista-corpo">
+            </tbody>    
+        </table>
+
+        <div class="infomacoesFinais">
+            <p><strong>Projeto Integrador Comunitário:</strong> Tecnologia que Transforma</p>
+            <p>Sistema de gestão para associações comunitárias</p>
+            
+            <div class="infomacoesFinais2">
+                <span>SOFTEX</span>
+                <span>PERNAMBUCO</span>
+            </div>
+        </div>
+    <script src="listacad.js"></script>
+</body>
+</html>
